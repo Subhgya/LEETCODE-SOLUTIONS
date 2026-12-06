@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0027-remove-element) |
+| [0051-n-queens](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0051-n-queens) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Math
 |  |
@@ -97,6 +98,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0051-n-queens) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -137,4 +139,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0011-container-with-most-water) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
