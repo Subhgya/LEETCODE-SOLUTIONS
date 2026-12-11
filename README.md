@@ -15,6 +15,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/0029-divide-two-integers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Subhgya/LEETCODE-SOLUTIONS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Divide and Conquer
